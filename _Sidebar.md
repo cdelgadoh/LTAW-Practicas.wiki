@@ -1,4 +1,4 @@
-Situar aquí enlace a la página principal
+# Panel de ejemplo
 
 ## Documentación
 
