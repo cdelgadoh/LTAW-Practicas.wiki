@@ -1,13 +1,13 @@
-# Índice
+## # Índice
 * [Mi CV](https://github.com/cdelgadoh/LTAW-Practicas/wiki#mi-cv)
 * [Mi equipamiento](https://github.com/cdelgadoh/LTAW-Practicas/wiki#mi-equipamiento)
 * [Enlaces](https://github.com/cdelgadoh/LTAW-Practicas/wiki#enlaces)
 * [Licencia](https://github.com/cdelgadoh/LTAW-Practicas/wiki#licencia)
 
-# Mi CV
-# Mi equipamiento
-# Enlaces
-# Licencia
+## # Mi CV
+## # Mi equipamiento
+## # Enlaces
+## # Licencia
 
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
