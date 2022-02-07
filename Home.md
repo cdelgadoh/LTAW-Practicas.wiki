@@ -21,14 +21,13 @@
 * Francés: Básico
 ### Habilidades
 * _Programación_
-* HTM5, CSS, JS > Asignatura de CSAAI
-* Web GL, three.js > Asignatura de GyV3D
-* Python > Asignatura de PTAVI
+    * HTM5, CSS, JS > Asignatura de CSAAI
+    * Web GL, three.js > Asignatura de GyV3D
+    * Python > Asignatura de PTAVI
 * _Otros programas_
-* Visual Studio Code
-* Matlab
-* Paquete de Microsoft office
-* EmuMix
+    * Visual Studio Code
+    * Matlab
+    * Paquete de Microsoft office
 ## Mi equipamiento
 | **Dispositivos** |      **S.O**       |  **RAM** | **Procesador**| **Gráficos** |
 |--------------|------------------|------|------|----------|
