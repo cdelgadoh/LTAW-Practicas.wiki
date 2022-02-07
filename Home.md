@@ -6,4 +6,6 @@ Esto es texto que va para la wiki....
 
 **Otro texto en negrita**
 
+Ejemplo de una imagen
+
 ![](https://github.com/cdelgadoh/LTAW-Practicas/raw/main/P0/Ejercicio2-img1.gif)
