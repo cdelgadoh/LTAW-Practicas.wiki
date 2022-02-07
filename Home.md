@@ -1,21 +1,34 @@
-## # Índice
+# Welcome to the LTAW-Practicas2 wiki!
+
+
+## Índice
 * [Mi CV](https://github.com/cdelgadoh/LTAW-Practicas/wiki#mi-cv)
 * [Mi equipamiento](https://github.com/cdelgadoh/LTAW-Practicas/wiki#mi-equipamiento)
 * [Enlaces](https://github.com/cdelgadoh/LTAW-Practicas/wiki#enlaces)
 * [Licencia](https://github.com/cdelgadoh/LTAW-Practicas/wiki#licencia)
 
-## # Mi CV
-## # Mi equipamiento
-## # Enlaces
-## # Licencia
+## Mi CV
+### Datos personales
+### Formación
+### Idiomas
+### Habilidades
+## Mi equipamiento
+| Dispositivos |       S.O        |  Memoria | Procesador| Gráficos |
+|--------------|------------------|------|------|----------|
+|Ordenador HP (URJC)|Ubuntu 20.04.3 LTS| 7,6 GiB |Intel® Core™ i5-8500 CPU @ 3.00GHz × 6|Mesa Intel® UHD Graphics 630 (CFL GT2)|
+
+| Periféricos  | Marca | Tipo de conexión|
+|--------------|------------------|------|
+| Ratón | HP | Conexión por USB |
+| Teclado | HP smart card keyboard | Conexión por USB |
+
+## Enlaces
+* [Prácticas de CSAAI](https://github.com/cdelgadoh/2020-2021-CSAAI-Practicas)
+* [Prácticas de 3D](https://github.com/cdelgadoh/3D)
+## Licencia
+![](https://github.com/cdelgadoh/LTAW-Practicas/blob/main/P0/licencia.png)
 
 
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-
-* Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-* Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
 La página principal deberá incluir los siguientes elementos de Markdown:
 
