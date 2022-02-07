@@ -9,21 +9,24 @@
 
 ## Mi CV
 ### Datos personales
+* **Nombre:** Cristina
+* **Apellidos:** Delgado Huertas
+* **Email:** crisdelgadohuertas@gmail.com
 ### Formación
+* Ingeniería de sistemas audiovisuales y multimedia
 ### Idiomas
 ### Habilidades
 ## Mi equipamiento
-| **Dispositivos** |      **S.O**       |  **Memoria** | **Procesador**| **Gráficos** |
+| **Dispositivos** |      **S.O**       |  **RAM** | **Procesador**| **Gráficos** |
 |--------------|------------------|------|------|----------|
-|**Ordenador HP** _(URJC)_|Ubuntu 20.04.3 LTS| 7,6 GiB |Intel® Core™ i5-8500 CPU @ 3.00GHz × 6|Mesa Intel® UHD Graphics 630 (CFL GT2)|
+|**Ordenador HP** _(URJC)_|Ubuntu 20.04.3 LTS 64 bits| 7,6 GiB |Intel® Core™ i5-8500 CPU @ 3.00GHz × 6|Mesa Intel® UHD Graphics 630 (CFL GT2)|
+|**Ordenador Acer Aspire**|Windows 10 64 bits| 8 GB |Intel(R) Celeron(R) 2957U @ 1.40GHz 1.40 GHz|Intel HD Graphics|
 
 | **Periféricos** | **Marca** | **Tipo de conexión** |
 |--------------|------------------|------|
 | **Ratón** _(URJC)_ | HP | Conexión por USB |
 | **Teclado** _(URJC)_ | HP smart card keyboard | Conexión por USB |
 
-### Software
-* Visual Studio Code
 
 ## Enlaces
 * [Prácticas de CSAAI](https://github.com/cdelgadoh/2020-2021-CSAAI-Practicas)
