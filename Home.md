@@ -1,5 +1,5 @@
 # Índice
-* [Mi CV]
+* [Mi CV](https://github.com/cdelgadoh/LTAW-Practicas/wiki#mi-cv)
 * [Mi equipamiento]
 * [Enlaces]
 * [Licencia]
