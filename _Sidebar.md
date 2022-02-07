@@ -1,5 +1,4 @@
 # Panel de ejemplo
-
 ## Documentación
 
 * Práctica 0
