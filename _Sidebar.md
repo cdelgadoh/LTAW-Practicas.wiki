@@ -1,4 +1,4 @@
-# Documentación
+# Prácticas
 
 * [Práctica 0](https://github.com/cdelgadoh/LTAW-Practicas/tree/main/P0)
 * [Práctica 1](https://github.com/cdelgadoh/LTAW-Practicas/tree/main/P1)
