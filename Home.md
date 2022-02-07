@@ -1,3 +1,10 @@
+# Índice
+* [Mi CV]
+* [Mi equipamiento]
+* [Enlaces]
+* [Licencia]
+
+
 La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
@@ -19,17 +26,3 @@ La página principal deberá incluir los siguientes elementos de Markdown:
 
 * Carpeta wiki dentro de cada práctica
 * Las imágenes de la wiki se meten en la carpeta wiki
-
--------
-
-Welcome to the LTAW-Practicas wiki!
-
-Esto es texto que va para la wiki....
-
-**Este texto se renderiza en negrita**
-
-**Otro texto en negrita**
-
-Ejemplo de una imagen
-
-![](https://github.com/cdelgadoh/LTAW-Practicas/raw/main/P0/Ejercicio2-img1.gif)
