@@ -13,9 +13,22 @@
 * **Apellidos:** Delgado Huertas
 * **Email:** crisdelgadohuertas@gmail.com
 ### Formación
+* Bachillerato de ciencias
 * Ingeniería de sistemas audiovisuales y multimedia
 ### Idiomas
+* Inglés: B2
+* Español: Nativo
+* Francés: Básico
 ### Habilidades
+* _Programación_
+* HTM5, CSS, JS > Asignatura de CSAAI
+* Web GL, three.js > Asignatura de GyV3D
+* Python > Asignatura de PTAVI
+* _Otros programas_
+* Visual Studio Code
+* Matlab
+* Paquete de Microsoft office
+* EmuMix
 ## Mi equipamiento
 | **Dispositivos** |      **S.O**       |  **RAM** | **Procesador**| **Gráficos** |
 |--------------|------------------|------|------|----------|
