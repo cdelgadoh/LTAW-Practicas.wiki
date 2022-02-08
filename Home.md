@@ -1,5 +1,5 @@
 # Welcome to the LTAW-Practicas2 wiki!
-
+![](https://github.com/cdelgadoh/LTAW-Practicas/blob/main/P0/Portada.jpeg)
 
 ## Índice
 * [**Mi CV**](https://github.com/cdelgadoh/LTAW-Practicas/wiki#mi-cv)
