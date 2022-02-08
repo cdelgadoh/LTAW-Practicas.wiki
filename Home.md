@@ -30,6 +30,8 @@
     * Matlab
     * Paquete de Microsoft office
 ## Mi equipamiento
+![](https://github.com/cdelgadoh/LTAW-Practicas/blob/main/P0/ordenador.jpeg)
+![](https://github.com/cdelgadoh/LTAW-Practicas/blob/main/P0/Portatil.jpeg)
 | **Dispositivos** |      **S.O**       |  **RAM** | **Procesador**| **Gráficos** |
 |--------------|------------------|------|------|----------|
 |**Ordenador HP** _(URJC)_|Ubuntu 20.04.3 LTS 64 bits| 7,6 GiB |Intel® Core™ i5-8500 CPU @ 3.00GHz × 6|Mesa Intel® UHD Graphics 630 (CFL GT2)|
