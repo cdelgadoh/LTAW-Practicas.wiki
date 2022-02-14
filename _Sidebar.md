@@ -1,5 +1,5 @@
 # Prácticas
-* [Página principal](https://github.com/cdelgadoh/LTAW-Practicas/wiki)
+> [Página principal](https://github.com/cdelgadoh/LTAW-Practicas/wiki)
 * [Práctica 1](https://github.com/cdelgadoh/LTAW-Practicas/wiki/Pr%C3%A1ctica-1)
 * [Práctica 2](https://github.com/cdelgadoh/LTAW-Practicas/tree/main/P2)
 * [Práctica 3](https://github.com/cdelgadoh/LTAW-Practicas/tree/main/P3)
