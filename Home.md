@@ -11,7 +11,7 @@
 ### Datos personales
 * **Nombre:** Cristina
 * **Apellidos:** Delgado Huertas
-* **Email:** crisdelgadohuertas@gmail.com
+* **Email:** c.delgadoh.2017@alumnos.urjc.es
 ### Formación
 * Bachillerato de ciencias
 * Ingeniería de sistemas audiovisuales y multimedia
