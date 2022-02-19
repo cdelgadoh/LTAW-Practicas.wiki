@@ -24,7 +24,4 @@
 ## Mejoras
 
 * Puedes incluir las mejoras que quieras, tanto a nivel de front-end como de back-end.
-
-* Una mejora que se propone es la siguiente:
-
 * Añadir el recurso /ls, que es una puerta trasera. Al solicitarse este recurso se generará una pagína html al vuelo (dinámica) con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal.
