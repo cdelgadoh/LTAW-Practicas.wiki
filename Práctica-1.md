@@ -2,9 +2,9 @@
 
 > Crear una aplicación web que sea una tienda on-line. 
 ## INDICE
-* [**Documentación técnica**](https://github.com/cdelgadoh/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#documentación-técnica)
-* [**Mejoras**](https://github.com/cdelgadoh/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#mejoras)
-* [**Manual de usuario**](https://github.com/cdelgadoh/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#manual-usuario)
+* [**Documentación técnica**](https://github.com/cdelgadoh/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#documentación-técnica)
+* [**Mejoras**](https://github.com/cdelgadoh/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/#mejoras)
+* [**Manual de usuario**](https://github.com/cdelgadoh/LTAW-Practicas/wiki/Pr%C3%A1ctica-1#manual-de-usuario)
 
 ## Documentación técnica
 **Servidor web** 
