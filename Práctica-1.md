@@ -1,12 +1,13 @@
 # Tienda Básica
 
 > Crear una aplicación web que sea una tienda on-line. 
-> Deberás crear tanto el servidor web (back-end) como la presentación al usuario (front-end). 
-> Debes hacer una documentación técnica y un manual de usuario, ambos en markdown en la wiki de la práctica P1.
+## INDICE
+* [**Documentación técnica**](https://github.com/cdelgadoh/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#documentación-técnica)
+* [**Mejoras**](https://github.com/cdelgadoh/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#mejoras)
+* [**Manual de usuario**](https://github.com/cdelgadoh/LTAW-Practicas/wiki/Pr%C3%A1ctica-1/_edit#manual-usuario)
 
-
-## Servidor web
-
+## Documentación técnica
+**Servidor web** 
 * El servidor web se debe implementar utilizando nodejs. 
 * Se deben utilizar explícitamente los módulos http y fs, además de todos aquellos que te resulten de interés (pero ninguno de alto nivel como Express). 
 
@@ -15,7 +16,7 @@
 * El servidor debe ser capaz de servir correctamente archivos html, css, javascript e imágenes. 
 * En caso de solicitarse algún recurso no disponible, debe generar una página html de error.
 
-## Front-end
+**Front-end**
 
 * La tienda estará hecha con páginas estáticas, en HTML y css (y javascript como mejora). 
 * Deberá haber al menos una página principal donde se muestren al menos 3 productos diferentes, cada uno con su imagen y un enlace a una página propia. 
@@ -23,5 +24,11 @@
 
 ## Mejoras
 
-* Puedes incluir las mejoras que quieras, tanto a nivel de front-end como de back-end.
-* Añadir el recurso /ls, que es una puerta trasera. Al solicitarse este recurso se generará una pagína html al vuelo (dinámica) con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal.
+* A nivel front-end.
+
+## Manual de usuario
+* Accedes al terminal y a la carpeta P1.
+* Introduces el comando `node tienda.js` --> El servidor se pone en marcha.
+* Abres el navegador e introduces `127.0.0.1:9090` ó `localhost:9090`.
+* Ahora podrás navegar por la tienda.
+
