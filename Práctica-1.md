@@ -27,7 +27,7 @@
 * A nivel front-end.
 
 ## Manual de usuario
-* Accedes al terminal y a la carpeta P1.
+* Accedes al terminal y a la carpeta P1/Tienda.
 * Introduces el comando `node tienda.js` --> El servidor se pone en marcha.
 * Abres el navegador e introduces `127.0.0.1:9090` ó `localhost:9090`.
 * Ahora podrás navegar por la tienda.
