@@ -22,6 +22,7 @@
 * El resto de mensajes que no sean comandos sí los re-enviará a los participantes del chat
 
 ## Mejoras
+* A nivel front-end.
 * Sonidos.
 * Usuarios con nicknames
 * "El usuario x está escribiendo..."
